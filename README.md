@@ -48,6 +48,7 @@ Software architecture, system design, DevOps, CI/CD, microservices architecture
 
 ## How I Work
 
+- I enjoy leading Agile teams, turning business goals into clear user stories, and delivering working software every sprint
 - I keep things simple and build for the long term
 - I learn new languages and tools quickly
 - I write clean code that other developers can easily read and maintain
