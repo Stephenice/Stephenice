@@ -2,7 +2,7 @@
 
 **Senior Software Engineer | Software Architect | Technical Lead**
 
-I have over 10 years of experience building software for real businesses. I design systems, lead teams, and ship products that work well and last a long time.
+I'm a senior software engineer and architect with 10+ years of experience designing and delivering scalable, secure, and maintainable systems. I work across the full stack, from API design and data modelling to cloud deployment and CI/CD, and I lead teams to ship high-quality software.
 
 ## What I Do
 
